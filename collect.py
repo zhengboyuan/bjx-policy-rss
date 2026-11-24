@@ -1,11 +1,9 @@
-"""Archive BJX's public policy index; never publish a challenge page as news."""
+"""Publish BJX's same-day policy index; never publish a challenge page as news."""
 from __future__ import annotations
 
 import argparse
 import json
 import os
-import re
-import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -48,6 +46,9 @@ def parse_page(raw: str) -> tuple[list[dict], int]:
 
 
 class Fetcher:
+    def __init__(self, headless=True):
+        self.headless = headless
+
     def __enter__(self):
         self.driver = self.browser = self.page = None
         return self
@@ -68,7 +69,7 @@ class Fetcher:
             except Exception as error:
                 print(f'HTTP access unavailable ({type(error).__name__}); trying standard browser', flush=True)
                 self.driver = sync_playwright().start()
-                options = {'headless': True}
+                options = {'headless': self.headless}
                 if os.environ.get('BROWSER_EXECUTABLE'):
                     options['executable_path'] = os.environ['BROWSER_EXECUTABLE']
                 self.browser = self.driver.chromium.launch(**options)
@@ -92,10 +93,9 @@ def publish(items, status):
     rss = ET.Element('rss', version='2.0')
     channel = ET.SubElement(rss, 'channel')
     for tag, value in {
-        'title': ('北极星电力网｜政策（历史归档与更新）' if status.get('archive_complete')
-                  else '北极星电力网｜政策（当前页预览，自动更新未启用）'),
+        'title': '北极星电力网｜政策（每日文章）',
         'link': PAGE,
-        'description': '非官方 RSS。归档北极星电力网政策栏目公开列表，保留标题、日期和原文链接。版权归原作者。',
+        'description': '非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。',
         'language': 'zh-cn', 'ttl': '360',
         'lastBuildDate': format_datetime(datetime.fromisoformat(status['updated_at'])),
     }.items():
@@ -118,49 +118,35 @@ def publish(items, status):
     atomic_write(ROOT / 'public/feed.xml', xml)
 
 
+def collect_daily(fetcher, *, now=None):
+    now = now or datetime.now(CST)
+    today = now.astimezone(CST).date()
+    current, maximum = fetcher.read(1)
+    oldest_on_page = datetime.fromisoformat(current[-1]['published_at']).date()
+    if maximum > 1 and oldest_on_page >= today:
+        raise ValueError('First page may not contain all of today\'s articles; refusing incomplete publication')
+    items = [row for row in current
+             if datetime.fromisoformat(row['published_at']).date() == today]
+    status = {
+        'updated_at': now.isoformat(),
+        'target_date': today.isoformat(),
+        'source_page': PAGE,
+        'source_pages': maximum,
+        'pages_fetched_this_run': 1,
+        'fetched_unique_count': len({row['url'] for row in current}),
+        'article_count': len(items),
+        'coverage': '仅收集栏目第一页中发布日期为目标日期的文章；若第一页可能未覆盖全部当天文章则停止发布。',
+    }
+    return items, status
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--full', action='store_true', help='Revisit every currently listed page')
+    parser.add_argument('--headed', action='store_true',
+                        help='Use a visible standard browser when headless access is blocked')
     args = parser.parse_args()
-    archive = ROOT / 'data/notices.json'
-    previous = json.loads(archive.read_text()) if archive.exists() else []
-    records = {item['url']: item for item in previous}
-    status_path = ROOT / 'public/status.json'
-    old_status = json.loads(status_path.read_text()) if status_path.exists() else {}
-    must_scan_all = args.full or not old_status.get('archive_complete', False)
-    known = set(records)
-    fetched = set()
-    signatures = set()
-    consecutive_known = 0
-    with Fetcher() as fetcher:
-        number, maximum = 1, 1
-        while number <= maximum:
-            current, maximum = fetcher.read(number)
-            urls = {row['url'] for row in current}
-            signature = tuple(sorted(urls))
-            if signature in signatures:
-                raise ValueError(f'Duplicate page at {number}; archive unchanged')
-            signatures.add(signature)
-            consecutive_known = consecutive_known + 1 if urls <= known else 0
-            fetched.update(urls)
-            records.update({row['url']: row for row in current})
-            print(f'Page {number}/{maximum}: {len(current)} records, {len(fetched)} unique fetched', flush=True)
-            if previous and not must_scan_all and consecutive_known >= 2:
-                break
-            if number == maximum:
-                break
-            time.sleep(2)
-            number += 1
-    items = sorted(records.values(), key=lambda row: (row['published_at'], row['url']), reverse=True)
-    status = {
-        'updated_at': datetime.now(CST).isoformat(), 'source_page': PAGE,
-        'source_pages': maximum, 'pages_fetched_this_run': number,
-        'full_scan_this_run': number == maximum, 'fetched_unique_count': len(fetched),
-        'archive_complete': number == maximum or old_status.get('archive_complete', False),
-        'archive_count': len(items), 'oldest_date': items[-1]['published_at'][:10],
-        'newest_date': items[0]['published_at'][:10],
-        'coverage': '首次遍历栏目当前公开分页，此后累积保存；不包含官网已下架或不再列出的更早文章。',
-    }
+    with Fetcher(headless=not args.headed) as fetcher:
+        items, status = collect_daily(fetcher)
     publish(items, status)
     print(json.dumps(status, ensure_ascii=False), flush=True)
 

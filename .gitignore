@@ -1,3 +1,4 @@
 .venv/
+.playwright-mcp/
 __pycache__/
 *.tmp
