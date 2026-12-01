@@ -1,14 +1,8 @@
-name: Collect daily policy and publish RSS
+name: Publish verified policy RSS
 on:
   workflow_dispatch:
-    inputs:
-      mode:
-        description: 'collect: 抓取并发布；publish: 仅发布已核实的数据'
-        type: choice
-        options: [collect, publish]
-        default: collect
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 concurrency:
@@ -23,26 +17,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - if: inputs.mode == 'collect'
-        run: pip install -r requirements.txt
-      - if: inputs.mode == 'collect'
-        run: python -m playwright install --with-deps chromium
-      - if: inputs.mode == 'collect'
-        run: python -m unittest discover -s tests -v
-      - if: inputs.mode == 'collect'
-        run: python -u collect.py
-      - name: Persist daily feed
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data public
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update daily policy RSS'
-            git push
-          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

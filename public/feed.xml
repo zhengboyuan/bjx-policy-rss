@@ -6,222 +6,456 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>360</ttl>
-    <lastBuildDate>Tue, 24 Nov 2026 14:20:26 +0800</lastBuildDate>
-    <atom:link href="https://raw.githubusercontent.com/zhengboyuan/bjx-policy-rss/main/public/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 09:51:21 +0800</lastBuildDate>
+    <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
     <item>
-      <title>广东省推进粤港澳大湾区世界级绿色低碳产业集群建设实施方案</title>
-      <link>https://guangfu.bjx.com.cn/news/20261124/1521428.shtml</link>
-      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261124/1521428.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广东省推进粤港澳大湾区世界级绿色低碳产业集群建设实施方案
-发布日期：2026-11-24
+      <title>四部门印发生物制造产业十五五规划，以生物合成推动工业减碳</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522318.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522318.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>四部门印发生物制造产业十五五规划，以生物合成推动工业减碳
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>广东：推进西北、西南等地区送电广东直流工程</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521422.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521422.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广东：推进西北、西南等地区送电广东直流工程
-发布日期：2026-11-24
+      <title>贵州新能源项目竞价：存量机制电价0.3515 元/度，增量竞价定价</title>
+      <link>https://guangfu.bjx.com.cn/news/20261201/1522316.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261201/1522316.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>贵州新能源项目竞价：存量机制电价0.3515 元/度，增量竞价定价
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>《西北—华东绿电联合交易方案》发布！采用多通道集中竞价交易</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521416.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521416.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>《西北—华东绿电联合交易方案》发布！采用多通道集中竞价交易
-发布日期：2026-11-24
+      <title>贵州省新能源可持续发展价格结算机制实施细则：所有参与机制电量结算的新能源企业均应与电网企业签订差价协议</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522300.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522300.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>贵州省新能源可持续发展价格结算机制实施细则：所有参与机制电量结算的新能源企业均应与电网企业签订差价协议
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>浙江电力零售市场实施细则（4.0版）发布！（附2027年版零售套餐指南）</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521412.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521412.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>浙江电力零售市场实施细则（4.0版）发布！（附2027年版零售套餐指南）
-发布日期：2026-11-24
+      <title>湖北省2025年度碳排放核查机构评估结果公示</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522296.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522296.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖北省2025年度碳排放核查机构评估结果公示
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>浙江电力中长期市场实施细则（4.0版）：月度双边协商以及挂牌交易设置分时段价格限制</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521385.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521385.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>浙江电力中长期市场实施细则（4.0版）：月度双边协商以及挂牌交易设置分时段价格限制
-发布日期：2026-11-24
+      <title>贵州省增量新能源项目可持续发展机制竞价实施细则：自发自用余电上网的分布式光伏纳入机制电价竞价主体范围</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522287.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522287.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>贵州省增量新能源项目可持续发展机制竞价实施细则：自发自用余电上网的分布式光伏纳入机制电价竞价主体范围
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>广西美丽园区建设行动方案（2026—2030年）（征求意见稿）</title>
-      <link>https://huanbao.bjx.com.cn/news/20261124/1521382.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261124/1521382.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广西美丽园区建设行动方案（2026—2030年）（征求意见稿）
-发布日期：2026-11-24
+      <title>天津完成碳核查机构评估，覆盖发电钢铁建材行业，核查项目全部合格</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522285.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522285.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>天津完成碳核查机构评估，覆盖发电钢铁建材行业，核查项目全部合格
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>每污染当量12元！河北拟确定挥发性有机物环境保护税适用税额</title>
-      <link>https://huanbao.bjx.com.cn/news/20261124/1521381.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261124/1521381.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>每污染当量12元！河北拟确定挥发性有机物环境保护税适用税额
-发布日期：2026-11-24
+      <title>江苏电力爬坡辅助服务市场实施细则（2026版）：初期市场各机组的报价下限1元/MWh 上限暂定为现货电能量市场出清价格上限</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522281.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522281.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>江苏电力爬坡辅助服务市场实施细则（2026版）：初期市场各机组的报价下限1元/MWh 上限暂定为现货电能量市场出清价格上限
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>广西征求美丽园区方案意见，建设零碳园区、零碳工厂</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521377.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521377.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广西征求美丽园区方案意见，建设零碳园区、零碳工厂
-发布日期：2026-11-24
+      <title>全文｜北京市大气污染防治条例</title>
+      <link>https://huanbao.bjx.com.cn/news/20261201/1522268.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261201/1522268.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>全文｜北京市大气污染防治条例
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>天津公示第一批碳普惠项目，覆盖居民节电、轨道交通绿色出行场景</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521369.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521369.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>天津公示第一批碳普惠项目，覆盖居民节电、轨道交通绿色出行场景
-发布日期：2026-11-24
+      <title>广东电力市场零售交易实施细则（2026年版）印发实施！实行峰谷调节过渡性机制</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522265.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522265.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>广东电力市场零售交易实施细则（2026年版）印发实施！实行峰谷调节过渡性机制
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>12家！黑龙江第二批拟复核通过化工园区名单</title>
-      <link>https://huanbao.bjx.com.cn/news/20261124/1521368.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261124/1521368.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>12家！黑龙江第二批拟复核通过化工园区名单
-发布日期：2026-11-24
+      <title>配置40%/2h储能！四川光伏项目优选！</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522263.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522263.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>配置40%/2h储能！四川光伏项目优选！
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>广东：聚焦风电机组大容量、智能化、抗台风、深远海发展方向！</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521366.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521366.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广东：聚焦风电机组大容量、智能化、抗台风、深远海发展方向！
-发布日期：2026-11-24
+      <title>云南拟出台钢铁产能置换细则，基准置换1.5:1，鼓励短流程、氢冶金工艺转型</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522261.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522261.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>云南拟出台钢铁产能置换细则，基准置换1.5:1，鼓励短流程、氢冶金工艺转型
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>青海公示2026年工业节能监察结果，多家企业列入持续整改</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521358.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521358.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>青海公示2026年工业节能监察结果，多家企业列入持续整改
-发布日期：2026-11-24
+      <title>浙江杭州首版次软件产品名单公示，三款电力智能量测软件入选</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522260.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522260.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>浙江杭州首版次软件产品名单公示，三款电力智能量测软件入选
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>重庆碳市场公路货运领域补充盘查企业名单</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521351.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521351.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>重庆碳市场公路货运领域补充盘查企业名单
-发布日期：2026-11-24
+      <title>配建储能528MWh！广东1.3GWh存量光伏竞配项目公布！</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522254.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522254.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>配建储能528MWh！广东1.3GWh存量光伏竞配项目公布！
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>福建启动工业节能降碳标准奖励申报</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521340.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521340.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>福建启动工业节能降碳标准奖励申报
-发布日期：2026-11-24
+      <title>山东省2025年度碳排放核查机构评估结果公示</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522252.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522252.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>山东省2025年度碳排放核查机构评估结果公示
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>绿色交通“十五五”规划：鼓励清洁能源开发配套储能设施，推动源网荷储充项目建设</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521336.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521336.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>绿色交通“十五五”规划：鼓励清洁能源开发配套储能设施，推动源网荷储充项目建设
-发布日期：2026-11-24
+      <title>浙江省重点行业大气环境绩效评级A、B级和引领性企业名单（2026年第六批）公示</title>
+      <link>https://huanbao.bjx.com.cn/news/20261201/1522247.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261201/1522247.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>浙江省重点行业大气环境绩效评级A、B级和引领性企业名单（2026年第六批）公示
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>河南省水污染防治条例</title>
-      <link>https://huanbao.bjx.com.cn/news/20261124/1521335.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261124/1521335.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>河南省水污染防治条例
-发布日期：2026-11-24
+      <title>15家！余姚公示第二批三星级绿色工厂企业名单</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522245.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522245.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>15家！余姚公示第二批三星级绿色工厂企业名单
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>四川绵阳：引入碳核算核查、碳足迹认证等专业服务机构</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521323.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521323.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>四川绵阳：引入碳核算核查、碳足迹认证等专业服务机构
-发布日期：2026-11-24
+      <title>47家！泰安公示2026年度第二批市级绿色制造名单</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522242.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522242.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>47家！泰安公示2026年度第二批市级绿色制造名单
+发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>辽宁省拟安排绿电直连项目公示：三项目入列</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521310.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521310.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>辽宁省拟安排绿电直连项目公示：三项目入列
-发布日期：2026-11-24
+      <title>四部门联合印发《关于加快提升锂电池铁路运输服务保障能力的意见》</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522236.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522236.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>四部门联合印发《关于加快提升锂电池铁路运输服务保障能力的意见》
+发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>长春市流域水生态环境保护“十五五”规划（征求意见稿）</title>
-      <link>https://huanbao.bjx.com.cn/news/20261124/1521307.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261124/1521307.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>长春市流域水生态环境保护“十五五”规划（征求意见稿）
-发布日期：2026-11-24
+      <title>山东省浅层地热能重点项目库拟入库项目名单公示</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522197.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522197.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>山东省浅层地热能重点项目库拟入库项目名单公示
+发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>北京启动零碳工厂征集，制造企业、数据中心纳入培育范围</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521304.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521304.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>北京启动零碳工厂征集，制造企业、数据中心纳入培育范围
-发布日期：2026-11-24
+      <title>三明出台十五五新型工业化专项规划，推进绿色制造体系建设，谋划2‑3 个零碳园区</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522175.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522175.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>三明出台十五五新型工业化专项规划，推进绿色制造体系建设，谋划2‑3 个零碳园区
+发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>广东出台大湾区世界级绿色低碳产业集群方案</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521298.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521298.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广东出台大湾区世界级绿色低碳产业集群方案
-发布日期：2026-11-24
+      <title>重庆市化工生产建设项目入园指引（试行）</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522163.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522163.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>重庆市化工生产建设项目入园指引（试行）
+发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>江西抚州临川区分布式光伏发电项目管理办法（征求意见稿）</title>
-      <link>https://guangfu.bjx.com.cn/news/20261124/1521297.shtml</link>
-      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261124/1521297.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>江西抚州临川区分布式光伏发电项目管理办法（征求意见稿）
-发布日期：2026-11-24
+      <title>四川绿色电力交易消费核算实施细则（V2.0）：独立储能放电电量不核发绿证</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522158.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522158.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>四川绿色电力交易消费核算实施细则（V2.0）：独立储能放电电量不核发绿证
+发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>265家！成都公示2026年度绿色制造梯度培育市级名单</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521293.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521293.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>265家！成都公示2026年度绿色制造梯度培育市级名单
-发布日期：2026-11-24
+      <title>银川征集民生类碳普惠方法学，覆盖低碳出行、垃圾分类等四大生活场景</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522155.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522155.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>银川征集民生类碳普惠方法学，覆盖低碳出行、垃圾分类等四大生活场景
+发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>387家！四川公示2026绿色制造梯度培育省级名单</title>
-      <link>https://news.bjx.com.cn/html/20261124/1521292.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261124/1521292.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>387家！四川公示2026绿色制造梯度培育省级名单
-发布日期：2026-11-24
+      <title>2026年四川小时级绿电交易试点实施方案：小时级绿电交易中电能量与绿电环境价值分别清分计算</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522153.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522153.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>2026年四川小时级绿电交易试点实施方案：小时级绿电交易中电能量与绿电环境价值分别清分计算
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>21家！衢州公示2026年度绿色低碳工厂名单</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522150.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522150.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>21家！衢州公示2026年度绿色低碳工厂名单
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>93个项目！ 国家能源局正式发布“人工智能+”能源试点项目清单</title>
+      <link>https://guangfu.bjx.com.cn/news/20261130/1522140.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261130/1522140.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>93个项目！ 国家能源局正式发布“人工智能+”能源试点项目清单
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>氢车推广7000辆！湖北发布氢能产业规模商用五年行动方案</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522134.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522134.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>氢车推广7000辆！湖北发布氢能产业规模商用五年行动方案
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>广东2027年电力市场年度交易工作通知发布：售电公司、批发用户分月年度双边电量 不得超过用户用电量40%</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522133.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522133.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>广东2027年电力市场年度交易工作通知发布：售电公司、批发用户分月年度双边电量 不得超过用户用电量40%
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>山东能源监管办创新优化独立储能参与市场机制</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522124.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522124.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>山东能源监管办创新优化独立储能参与市场机制
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>河北省固体废物污染防治“十五五”规划（征求意见稿）</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522118.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522118.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>河北省固体废物污染防治“十五五”规划（征求意见稿）
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>湖北发布深化环评改革支持产业园区高质量发展的若干措施</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522104.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522104.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>湖北发布深化环评改革支持产业园区高质量发展的若干措施
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>国家能源局正式发布《“人工智能+”能源试点项目清单》</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522101.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522101.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>国家能源局正式发布《“人工智能+”能源试点项目清单》
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>福建省级工业节能改造项目开始申报，重点推动钢铁水泥玻璃存量能效提升</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522090.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522090.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>福建省级工业节能改造项目开始申报，重点推动钢铁水泥玻璃存量能效提升
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>16.75GW！内蒙古鄂尔多斯公布绿电直连及市场化新能源项目清单！</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522089.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522089.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>16.75GW！内蒙古鄂尔多斯公布绿电直连及市场化新能源项目清单！
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>51个！内蒙古拟认定第二批自治区先进级智能工厂</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522087.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522087.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>51个！内蒙古拟认定第二批自治区先进级智能工厂
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>广西城市更新“十五五”规划：新建和升级改造生活垃圾焚烧设施8座</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522084.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522084.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>广西城市更新“十五五”规划：新建和升级改造生活垃圾焚烧设施8座
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>三年增量1.65GW/6.6GWh！贵州电网侧独立储能项目开始申报！</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522079.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522079.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>三年增量1.65GW/6.6GWh！贵州电网侧独立储能项目开始申报！
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>内江中心城区城市更新“十五五”规划：改造污水处理厂10座</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522076.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522076.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>内江中心城区城市更新“十五五”规划：改造污水处理厂10座
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>重庆编制低碳园区评价地方标准，划分低碳‑近零碳‑零碳三等级，明确碳排放核算规则</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522070.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522070.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>重庆编制低碳园区评价地方标准，划分低碳‑近零碳‑零碳三等级，明确碳排放核算规则
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>《广东省应对气候变化“十五五”行动方案》印发</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522068.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522068.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>《广东省应对气候变化“十五五”行动方案》印发
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>广东电力市场2027年交易关键机制和参数公布：约定价差部分±0.005元/千瓦时之间</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522064.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522064.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>广东电力市场2027年交易关键机制和参数公布：约定价差部分±0.005元/千瓦时之间
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>《美丽内江建设“十五五”规划》印发</title>
+      <link>https://huanbao.bjx.com.cn/news/20261130/1522063.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522063.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>《美丽内江建设“十五五”规划》印发
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>深圳碳市场新规征求意见，CCER+本地碳普惠可用于企业配额清缴抵销</title>
+      <link>https://news.bjx.com.cn/html/20261130/1522061.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522061.shtml</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>深圳碳市场新规征求意见，CCER+本地碳普惠可用于企业配额清缴抵销
+发布日期：2026-11-30
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>西藏自治区电力中长期市场实施细则（征求意见稿）：月内交易暂按周开展 具备条件后逐步过渡至按日连续开市</title>
+      <link>https://news.bjx.com.cn/html/20261127/1522040.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522040.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>西藏自治区电力中长期市场实施细则（征求意见稿）：月内交易暂按周开展 具备条件后逐步过渡至按日连续开市
+发布日期：2026-11-27
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>多个电力项目入选！工信部公布第八批国家工业遗产名单</title>
+      <link>https://news.bjx.com.cn/html/20261127/1522032.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522032.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>多个电力项目入选！工信部公布第八批国家工业遗产名单
+发布日期：2026-11-27
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>广东印发首批存量地面集中式光伏电站竞争性配置入选项目清单</title>
+      <link>https://news.bjx.com.cn/html/20261127/1522025.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522025.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>广东印发首批存量地面集中式光伏电站竞争性配置入选项目清单
+发布日期：2026-11-27
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>广东算力发展“十五五”规划：推动电网公司支持重要算力设施建设双回路供电</title>
+      <link>https://news.bjx.com.cn/html/20261127/1522009.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522009.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>广东算力发展“十五五”规划：推动电网公司支持重要算力设施建设双回路供电
+发布日期：2026-11-27
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>重点支持六大类型！广州公开征集美丽蓝天重点储备项目</title>
+      <link>https://huanbao.bjx.com.cn/news/20261127/1522008.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261127/1522008.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>重点支持六大类型！广州公开征集美丽蓝天重点储备项目
+发布日期：2026-11-27
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>苏州市“十五五”水利水务发展规划：新改扩建及迁建18座城镇污水处理厂</title>
+      <link>https://huanbao.bjx.com.cn/news/20261127/1521995.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261127/1521995.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>苏州市“十五五”水利水务发展规划：新改扩建及迁建18座城镇污水处理厂
+发布日期：2026-11-27
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>贵州省绿电直连发展有序推进工作通知（试行）</title>
+      <link>https://guangfu.bjx.com.cn/news/20261127/1521991.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261127/1521991.shtml</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <description>贵州省绿电直连发展有序推进工作通知（试行）
+发布日期：2026-11-27
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
   </channel>
