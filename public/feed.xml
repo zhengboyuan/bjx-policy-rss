@@ -6,8 +6,35 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 15:00:35 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:33:43 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>湖南印发《长株潭一体化发展“十五五”规划》：配套建设新型储能设施 加强智慧电网建设</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522407.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522407.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖南印发《长株潭一体化发展“十五五”规划》：配套建设新型储能设施 加强智慧电网建设
+发布日期：2026-12-01
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>国家能源局征求光伏发电利用率统计监测管理办法</title>
+      <link>https://guangfu.bjx.com.cn/news/20261201/1522404.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261201/1522404.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>国家能源局征求光伏发电利用率统计监测管理办法
+发布日期：2026-12-01
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>光伏发电利用率统计监测管理办法（公开征求意见稿）：与电力市场交易相关的受限电量，按四项原则判定</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522402.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522402.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>光伏发电利用率统计监测管理办法（公开征求意见稿）：与电力市场交易相关的受限电量，按四项原则判定
+发布日期：2026-12-01
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>陕西省2027年电力市场化交易实施方案：用电侧年度签约比例不低于上一年实际用电量的83%</title>
       <link>https://news.bjx.com.cn/html/20261201/1522393.shtml</link>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
       <description>广东电力市场2027年交易关键机制和参数公布：约定价差部分±0.005元/千瓦时之间
 发布日期：2026-11-30
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>《美丽内江建设“十五五”规划》印发</title>
-      <link>https://huanbao.bjx.com.cn/news/20261130/1522063.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522063.shtml</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-      <description>《美丽内江建设“十五五”规划》印发
-发布日期：2026-11-30
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>深圳碳市场新规征求意见，CCER+本地碳普惠可用于企业配额清缴抵销</title>
-      <link>https://news.bjx.com.cn/html/20261130/1522061.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522061.shtml</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-      <description>深圳碳市场新规征求意见，CCER+本地碳普惠可用于企业配额清缴抵销
-发布日期：2026-11-30
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>西藏自治区电力中长期市场实施细则（征求意见稿）：月内交易暂按周开展 具备条件后逐步过渡至按日连续开市</title>
-      <link>https://news.bjx.com.cn/html/20261127/1522040.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522040.shtml</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-      <description>西藏自治区电力中长期市场实施细则（征求意见稿）：月内交易暂按周开展 具备条件后逐步过渡至按日连续开市
-发布日期：2026-11-27
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
   </channel>
