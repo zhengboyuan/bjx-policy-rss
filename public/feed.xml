@@ -6,8 +6,26 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 15:33:43 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:34:08 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>两部门印发《虚拟电厂参与电力市场交易工作指引》</title>
+      <link>https://guangfu.bjx.com.cn/news/20261201/1522430.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261201/1522430.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>两部门印发《虚拟电厂参与电力市场交易工作指引》
+发布日期：2026-12-01
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>国家发改委、能源局印发《虚拟电厂参与电力市场交易工作指引》</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522428.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522428.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>国家发改委、能源局印发《虚拟电厂参与电力市场交易工作指引》
+发布日期：2026-12-01
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>湖南印发《长株潭一体化发展“十五五”规划》：配套建设新型储能设施 加强智慧电网建设</title>
       <link>https://news.bjx.com.cn/html/20261201/1522407.shtml</link>
@@ -437,24 +455,6 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522070.shtml</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
       <description>重庆编制低碳园区评价地方标准，划分低碳‑近零碳‑零碳三等级，明确碳排放核算规则
-发布日期：2026-11-30
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>《广东省应对气候变化“十五五”行动方案》印发</title>
-      <link>https://huanbao.bjx.com.cn/news/20261130/1522068.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261130/1522068.shtml</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-      <description>《广东省应对气候变化“十五五”行动方案》印发
-发布日期：2026-11-30
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>广东电力市场2027年交易关键机制和参数公布：约定价差部分±0.005元/千瓦时之间</title>
-      <link>https://news.bjx.com.cn/html/20261130/1522064.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261130/1522064.shtml</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-      <description>广东电力市场2027年交易关键机制和参数公布：约定价差部分±0.005元/千瓦时之间
 发布日期：2026-11-30
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
