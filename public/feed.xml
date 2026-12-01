@@ -6,8 +6,17 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>360</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 13:40:47 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:10:56 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>陕西省2027年电力市场化交易实施方案：用电侧年度签约比例不低于上一年实际用电量的83%</title>
+      <link>https://news.bjx.com.cn/html/20261201/1522393.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522393.shtml</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>陕西省2027年电力市场化交易实施方案：用电侧年度签约比例不低于上一年实际用电量的83%
+发布日期：2026-12-01
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>2027年度西藏自治区电力中长期交易方案（征求意见稿）：2027年直接交易电量80亿千瓦时 代理购电量98亿千瓦时</title>
       <link>https://news.bjx.com.cn/html/20261201/1522385.shtml</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522040.shtml</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
       <description>西藏自治区电力中长期市场实施细则（征求意见稿）：月内交易暂按周开展 具备条件后逐步过渡至按日连续开市
-发布日期：2026-11-27
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>多个电力项目入选！工信部公布第八批国家工业遗产名单</title>
-      <link>https://news.bjx.com.cn/html/20261127/1522032.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261127/1522032.shtml</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-      <description>多个电力项目入选！工信部公布第八批国家工业遗产名单
 发布日期：2026-11-27
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
