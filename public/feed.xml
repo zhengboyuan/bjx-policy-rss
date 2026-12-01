@@ -5,8 +5,8 @@
     <link>https://news.bjx.com.cn/zc/1/</link>
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
-    <ttl>360</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 14:10:56 +0800</lastBuildDate>
+    <ttl>30</ttl>
+    <lastBuildDate>Tue, 01 Dec 2026 15:00:35 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
     <item>
       <title>陕西省2027年电力市场化交易实施方案：用电侧年度签约比例不低于上一年实际用电量的83%</title>
