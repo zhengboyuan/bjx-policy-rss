@@ -6,8 +6,17 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 12:07:47 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:38:04 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>贵州开展2027年新能源增量项目机制电价竞价：电量总规模111亿千瓦时</title>
+      <link>https://news.bjx.com.cn/html/20261202/1522551.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261202/1522551.shtml</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+      <description>贵州开展2027年新能源增量项目机制电价竞价：电量总规模111亿千瓦时
+发布日期：2026-12-02
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>国家能源局修订印发《供电企业信息公开实施办法》</title>
       <link>https://guangfu.bjx.com.cn/news/20261202/1522544.shtml</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522252.shtml</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
       <description>山东省2025年度碳排放核查机构评估结果公示
-发布日期：2026-12-01
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>浙江省重点行业大气环境绩效评级A、B级和引领性企业名单（2026年第六批）公示</title>
-      <link>https://huanbao.bjx.com.cn/news/20261201/1522247.shtml</link>
-      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261201/1522247.shtml</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-      <description>浙江省重点行业大气环境绩效评级A、B级和引领性企业名单（2026年第六批）公示
 发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
