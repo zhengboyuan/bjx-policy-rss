@@ -6,8 +6,17 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 16:08:38 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:08:51 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>住建部：城市建筑垃圾管理办法（征求意见稿）</title>
+      <link>https://huanbao.bjx.com.cn/news/20261202/1522584.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261202/1522584.shtml</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+      <description>住建部：城市建筑垃圾管理办法（征求意见稿）
+发布日期：2026-12-02
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>2027年广西电力市场化交易文件征求意见：对零售用户各时段结算价格设定封顶、托底价格条款</title>
       <link>https://news.bjx.com.cn/html/20261202/1522581.shtml</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522263.shtml</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
       <description>配置40%/2h储能！四川光伏项目优选！
-发布日期：2026-12-01
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>云南拟出台钢铁产能置换细则，基准置换1.5:1，鼓励短流程、氢冶金工艺转型</title>
-      <link>https://news.bjx.com.cn/html/20261201/1522261.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522261.shtml</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-      <description>云南拟出台钢铁产能置换细则，基准置换1.5:1，鼓励短流程、氢冶金工艺转型
 发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
