@@ -36,6 +36,8 @@ PLAYWRIGHT_BROWSERS_PATH=.state/ms-playwright .venv/bin/python collect.py --head
 python -m unittest discover -s tests -v
 ```
 
-本机采集并核实 `data/notices.json`、`public/feed.xml`、`public/status.json` 后，将这些文件更新到 GitHub 仓库，再手动运行 **Publish verified policy RSS** workflow。该 workflow 仅把 `public/` 部署到 GitHub Pages，不运行采集，不自动提交或推送。
+本机采集并核实 `data/notices.json`、`public/feed.xml`、`public/status.json` 后，将这些文件更新到 GitHub 仓库，推送到main分支时自动运行 **Publish verified policy RSS** workflow，也可手动运行。该 workflow 仅把 `public/` 部署到 GitHub Pages，不运行采集，不自动提交或推送。
 
-`status.json` 如实记录归档完整性、正文成功/待抓/失败数量及 `automatic_updates: false`。发布日期保留原日期；RSS 阅读器是否加载全部历史取决于阅读器。版权归原作者。
+本机EnergyKB定时任务每30分钟读取政策第一页前50条，合并到现有归档，不删除历史或已有正文。归档是否完整仍按实际扫描结果标注；定时读取当前页不等于补齐全部历史分页。脚本与运行日志位于本机EnergyKB运行目录。GitHub仅发布已经在本机生成并提交的文件。
+
+`status.json` 如实记录归档完整性、正文成功/待抓/失败数量及 `automatic_updates`（定时列表采集为true，手动采集本身不代表已启用定时任务）。发布日期保留原日期；RSS 阅读器是否加载全部历史取决于阅读器。版权归原作者。

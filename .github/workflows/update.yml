@@ -1,5 +1,9 @@
 name: Publish verified policy RSS
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/**'
   workflow_dispatch:
 permissions:
   contents: read
