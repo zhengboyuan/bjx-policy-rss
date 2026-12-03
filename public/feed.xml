@@ -6,8 +6,17 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 10:12:04 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:42:31 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>江西武宁县征求分布式光伏项目建设管理办法</title>
+      <link>https://guangfu.bjx.com.cn/news/20261203/1522679.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261203/1522679.shtml</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>江西武宁县征求分布式光伏项目建设管理办法
+发布日期：2026-12-03
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>广东征集节能降碳典型案例，覆盖工业建筑交通数据中心等领域</title>
       <link>https://news.bjx.com.cn/html/20261203/1522669.shtml</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261201/1522407.shtml</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
       <description>湖南印发《长株潭一体化发展“十五五”规划》：配套建设新型储能设施 加强智慧电网建设
-发布日期：2026-12-01
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>国家能源局征求光伏发电利用率统计监测管理办法</title>
-      <link>https://guangfu.bjx.com.cn/news/20261201/1522404.shtml</link>
-      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261201/1522404.shtml</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-      <description>国家能源局征求光伏发电利用率统计监测管理办法
 发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
