@@ -6,8 +6,35 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 11:12:46 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:42:58 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>征西藏电力市场应急处置预案 （征求意见稿）：设置突发事件总体应急预案1个、专项预案6个</title>
+      <link>https://news.bjx.com.cn/html/20261203/1522698.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261203/1522698.shtml</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>征西藏电力市场应急处置预案 （征求意见稿）：设置突发事件总体应急预案1个、专项预案6个
+发布日期：2026-12-03
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>西藏明确独立储能容量电价190元/千瓦·年</title>
+      <link>https://news.bjx.com.cn/html/20261203/1522695.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261203/1522695.shtml</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>西藏明确独立储能容量电价190元/千瓦·年
+发布日期：2026-12-03
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>附重点项目 | 台州市工业固体废物污染环境防治“十五五”规划（征求意见稿）</title>
+      <link>https://huanbao.bjx.com.cn/news/20261203/1522693.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261203/1522693.shtml</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>附重点项目 | 台州市工业固体废物污染环境防治“十五五”规划（征求意见稿）
+发布日期：2026-12-03
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>朝阳市水安全保障“十五五”规划（征求意见稿）</title>
       <link>https://huanbao.bjx.com.cn/news/20261203/1522691.shtml</link>
@@ -429,33 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
       <description>国家能源局印发新版《供电企业信息公开实施办法》
 发布日期：2026-12-02
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>97个项目！宁波公示产品碳足迹核算认证拟补助清单</title>
-      <link>https://news.bjx.com.cn/html/20261202/1522442.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261202/1522442.shtml</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-      <description>97个项目！宁波公示产品碳足迹核算认证拟补助清单
-发布日期：2026-12-02
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>4家！湖南公布国家级零碳园区培育名单</title>
-      <link>https://news.bjx.com.cn/html/20261202/1522439.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261202/1522439.shtml</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-      <description>4家！湖南公布国家级零碳园区培育名单
-发布日期：2026-12-02
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>两部门印发《虚拟电厂参与电力市场交易工作指引》</title>
-      <link>https://guangfu.bjx.com.cn/news/20261201/1522430.shtml</link>
-      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261201/1522430.shtml</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-      <description>两部门印发《虚拟电厂参与电力市场交易工作指引》
-发布日期：2026-12-01
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
   </channel>
