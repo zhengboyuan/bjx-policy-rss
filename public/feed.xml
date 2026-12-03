@@ -6,8 +6,17 @@
     <description>非官方 RSS。仅收集北极星电力网政策栏目当天文章的标题、日期和原文链接。版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 17:16:22 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:28:13 +0800</lastBuildDate>
     <atom:link href="https://news.bjx.com.cn/zc/1/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>《广东省天然气管道运输价格管理办法》发布</title>
+      <link>https://news.bjx.com.cn/html/20261203/1522755.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261203/1522755.shtml</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>《广东省天然气管道运输价格管理办法》发布
+发布日期：2026-12-03
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>2026年上海市煤电机组升级改造扶持资金公示</title>
       <link>https://news.bjx.com.cn/html/20261203/1522754.shtml</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261202/1522468.shtml</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
       <description>两部委：鼓励虚拟电厂报量报价参与现货市场！鼓励建立以市场为主的削峰填谷市场
-发布日期：2026-12-02
-来源：北极星电力网政策栏目。点击原文查看全文。</description>
-    </item>
-    <item>
-      <title>124项！江苏常州2026年新型储能电站拟奖励企业名单公布</title>
-      <link>https://news.bjx.com.cn/html/20261202/1522457.shtml</link>
-      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261202/1522457.shtml</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-      <description>124项！江苏常州2026年新型储能电站拟奖励企业名单公布
 发布日期：2026-12-02
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
