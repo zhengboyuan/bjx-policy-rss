@@ -6,7 +6,7 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 10:56:32 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:26:58 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>海南澄迈公开征求《澄迈县“十五五”农村电网发展规划（征求意见稿）》意见</title>
@@ -86,6 +86,15 @@
       <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261204/1522781.shtml</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
       <description>山东发文加强环境保护税管理支持全省低碳减排
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>海南澄迈县：到2030年实现新增及存量高风险分布式光伏“四可”100%全覆盖</title>
+      <link>https://guangfu.bjx.com.cn/news/20261204/1522850.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261204/1522850.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>海南澄迈县：到2030年实现新增及存量高风险分布式光伏“四可”100%全覆盖
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
