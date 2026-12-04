@@ -6,8 +6,26 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 18:00:02 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:00:14 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>官方解读 | 《电网公平开放监管办法》</title>
+      <link>https://news.bjx.com.cn/html/20261204/1522926.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261204/1522926.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>官方解读 | 《电网公平开放监管办法》
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>新版《电网公平开放监管办法》发布</title>
+      <link>https://news.bjx.com.cn/html/20261204/1522925.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261204/1522925.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>新版《电网公平开放监管办法》发布
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>国网甘肃：未提供配储的独立储能，可申报享受可靠容量补偿</title>
       <link>https://news.bjx.com.cn/html/20261204/1522919.shtml</link>
