@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 12:31:28 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:31:52 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>浙江发布低（零）碳园区综合服务方案，2028实现零碳园区整园授信全覆盖</title>
+      <link>https://news.bjx.com.cn/html/20261209/1523414.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261209/1523414.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <description>浙江发布低（零）碳园区综合服务方案，2028实现零碳园区整园授信全覆盖
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>上海公布2026年度新型储能奖励项目目录、3个项目入选！</title>
       <link>https://news.bjx.com.cn/html/20261209/1523399.shtml</link>
@@ -221,6 +230,15 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261209/1523275.shtml</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古公布2026年绿色制造单位
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>关于发布〈污染物排放自动监测设备标记规则〉的公告（修订草案征求意见稿）</title>
+      <link>https://huanbao.bjx.com.cn/news/20261209/1523416.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261209/1523416.shtml</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <description>关于发布〈污染物排放自动监测设备标记规则〉的公告（修订草案征求意见稿）
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
