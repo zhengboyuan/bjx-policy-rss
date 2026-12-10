@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 11:37:05 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:38:06 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>四川广元氢能十年规划征求意见</title>
+      <link>https://news.bjx.com.cn/html/20261210/1523571.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261210/1523571.shtml</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <description>四川广元氢能十年规划征求意见
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>4.6GW风光指标！湖北公示2026年度第三批新能源发电项目</title>
       <link>https://news.bjx.com.cn/html/20261210/1523563.shtml</link>
