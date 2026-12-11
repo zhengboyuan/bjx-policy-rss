@@ -6,7 +6,7 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 16:19:49 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:49:55 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>上海做好2026年电力迎峰度冬工作通知：今冬有序用电规模为1290万千瓦 达到历史最高负荷的30%</title>
@@ -410,6 +410,15 @@
       <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261211/1523632.shtml</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
       <description>福建省海洋生态环境保护条例（草案送审稿）
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>国家能源局征求《分布式电源接入电网运行控制规范》等128项行业标准废止意见</title>
+      <link>https://guangfu.bjx.com.cn/news/20261211/1523761.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261211/1523761.shtml</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>国家能源局征求《分布式电源接入电网运行控制规范》等128项行业标准废止意见
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
