@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T13:49:17.696236+08:00",
+  "updated_at": "2026-12-11T14:49:29.076410+08:00",
   "source_page": "https://news.bjx.com.cn/zc/1/",
   "archive_complete": false,
-  "archive_count": 305,
+  "archive_count": 308,
   "oldest_date": "2026-11-05",
   "newest_date": "2026-12-11",
   "pages_fetched_this_run": 1,
@@ -11,7 +11,7 @@
   "automatic_updates": true,
   "mode": "local_periodic_list",
   "coverage": "保留已有历史和正文；定时读取当前第一页前50条，不表示全站历史已完整抓取。",
-  "content_pending_count": 305,
+  "content_pending_count": 308,
   "content_failed_count": 0,
   "content_success_count": 0
 }
