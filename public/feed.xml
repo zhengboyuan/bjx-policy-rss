@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 14:49:29 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:19:35 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>冀北电力市场零售交易方案：执行峰谷电价的用户应签订分时零售套餐</title>
+      <link>https://news.bjx.com.cn/html/20261211/1523744.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261211/1523744.shtml</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>冀北电力市场零售交易方案：执行峰谷电价的用户应签订分时零售套餐
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>冀北电力市场2027年结算方案：现货市场运行前暂采用“月清月结”的结算模式</title>
       <link>https://news.bjx.com.cn/html/20261211/1523743.shtml</link>
