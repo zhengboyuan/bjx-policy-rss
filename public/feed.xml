@@ -6,7 +6,7 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 15:19:35 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:49:42 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>冀北电力市场零售交易方案：执行峰谷电价的用户应签订分时零售套餐</title>
@@ -54,11 +54,11 @@
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
     <item>
-      <title>江西省序推动多用户绿电直连发展有关事项：支持因消纳受限等原因无法并网的新能源转为多用户绿电直连电源</title>
+      <title>江西省推动多用户绿电直连发展有关事项：支持因消纳受限等原因无法并网的新能源转为多用户绿电直连电源</title>
       <link>https://news.bjx.com.cn/html/20261211/1523722.shtml</link>
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261211/1523722.shtml</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-      <description>江西省序推动多用户绿电直连发展有关事项：支持因消纳受限等原因无法并网的新能源转为多用户绿电直连电源
+      <description>江西省推动多用户绿电直连发展有关事项：支持因消纳受限等原因无法并网的新能源转为多用户绿电直连电源
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
@@ -392,6 +392,15 @@
       <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261211/1523632.shtml</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
       <description>福建省海洋生态环境保护条例（草案送审稿）
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>江西：有序推动多用户绿电直连发展</title>
+      <link>https://guangfu.bjx.com.cn/news/20261211/1523752.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261211/1523752.shtml</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>江西：有序推动多用户绿电直连发展
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
