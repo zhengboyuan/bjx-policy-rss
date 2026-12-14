@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://news.bjx.com.cn/html/20261214/1523948.shtml",
+    "title": "《重庆市“十五五”人工智能发展规划（2026—2030年）》发布",
+    "published_at": "2026-12-14T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
     "url": "https://news.bjx.com.cn/html/20261214/1523938.shtml",
     "title": "河南省电力辅助服务市场实施细则（试行）：燃煤机组申报调频容量范围额定容量3%～7.5%",
     "published_at": "2026-12-14T00:00:00+08:00",
@@ -292,6 +302,16 @@
   {
     "url": "https://huanbao.bjx.com.cn/news/20261214/1523805.shtml",
     "title": "内蒙古自治区“十五五”生态环境保护规划",
+    "published_at": "2026-12-14T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://guangfu.bjx.com.cn/news/20261214/1523943.shtml",
+    "title": "河南省印发集中式新能源发电企业集中报价实施方案",
     "published_at": "2026-12-14T00:00:00+08:00",
     "content_html": null,
     "content_text": null,

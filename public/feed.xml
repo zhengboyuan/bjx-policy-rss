@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Mon, 14 Dec 2026 14:22:52 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:23:01 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>《重庆市“十五五”人工智能发展规划（2026—2030年）》发布</title>
+      <link>https://news.bjx.com.cn/html/20261214/1523948.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261214/1523948.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+      <description>《重庆市“十五五”人工智能发展规划（2026—2030年）》发布
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>河南省电力辅助服务市场实施细则（试行）：燃煤机组申报调频容量范围额定容量3%～7.5%</title>
       <link>https://news.bjx.com.cn/html/20261214/1523938.shtml</link>
@@ -275,6 +284,15 @@
       <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261214/1523805.shtml</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区“十五五”生态环境保护规划
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>河南省印发集中式新能源发电企业集中报价实施方案</title>
+      <link>https://guangfu.bjx.com.cn/news/20261214/1523943.shtml</link>
+      <guid isPermaLink="true">https://guangfu.bjx.com.cn/news/20261214/1523943.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省印发集中式新能源发电企业集中报价实施方案
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
