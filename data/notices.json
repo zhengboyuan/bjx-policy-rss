@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://news.bjx.com.cn/html/20261221/1524906.shtml",
+    "title": "安徽电力市场零售交易指南（2027年版）：固定价格套餐电量占比不超过30%",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261221/1524905.shtml",
+    "title": "重庆电力现货交易实施细则（V3.0）：独立储能以“报量报价”的方式参与电力现货市场",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261221/1524903.shtml",
+    "title": "国家数据局公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
     "url": "https://news.bjx.com.cn/html/20261221/1524900.shtml",
     "title": "安徽电力市场中长期交易指南（2027年版）：分布式电源由虚拟电厂代理参与绿电交易",
     "published_at": "2026-12-21T00:00:00+08:00",
