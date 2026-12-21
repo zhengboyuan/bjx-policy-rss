@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://news.bjx.com.cn/html/20261221/1524914.shtml",
+    "title": "海南电力市场保底售电实施方案（2026年V1.1版）发布",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261221/1524912.shtml",
+    "title": "安徽电力市场结算指南（2027年版）：未参与现货的经营主体均按照24时段解耦结算",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261221/1524909.shtml",
+    "title": "重庆电力市场电费结算实施细则（V3.0）：就近消纳项目使用公共电网按下网电量缴纳系统运行费",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261221/1524908.shtml",
+    "title": "海南电力市场履约风险管理实施细则（2026年V1.1版）发布",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
     "url": "https://news.bjx.com.cn/html/20261221/1524906.shtml",
     "title": "安徽电力市场零售交易指南（2027年版）：固定价格套餐电量占比不超过30%",
     "published_at": "2026-12-21T00:00:00+08:00",
