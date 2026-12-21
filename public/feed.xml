@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 16:03:21 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:03:38 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>广州印发《广州市加快电网建设规定》</title>
+      <link>https://news.bjx.com.cn/html/20261221/1524927.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261221/1524927.shtml</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>广州印发《广州市加快电网建设规定》
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>国家能源局修订印发《电力并网运行管理规定》</title>
       <link>https://news.bjx.com.cn/html/20261221/1524919.shtml</link>
