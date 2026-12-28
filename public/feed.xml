@@ -6,7 +6,7 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 14:34:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:34:18 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>生态环境部：《温室气体自愿减排项目方法学 固体废物二氧化碳矿化封存》公开征求意见</title>
@@ -167,6 +167,15 @@
       <guid isPermaLink="true">https://news.bjx.com.cn/html/20261228/1525690.shtml</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
       <description>306家！河北公示2026年度第二批省级绿色制造名单
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
+    <item>
+      <title>杭州：到2030年全市污水处理规模力争达到460万吨/日</title>
+      <link>https://huanbao.bjx.com.cn/news/20261228/1525862.shtml</link>
+      <guid isPermaLink="true">https://huanbao.bjx.com.cn/news/20261228/1525862.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>杭州：到2030年全市污水处理规模力争达到460万吨/日
 发布日期：
 来源：北极星电力网政策栏目。点击原文查看全文。</description>
     </item>
