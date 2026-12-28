@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 09:32:32 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:02:44 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>河南省电力现货市场交易实施细则：初期分布式新能源接受现货市场价格</title>
+      <link>https://news.bjx.com.cn/html/20261228/1525762.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261228/1525762.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省电力现货市场交易实施细则：初期分布式新能源接受现货市场价格
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>蒙东电力市场中长期交易实施细则（2027年版）：对直接参与市场交易的经营主体不再人为规定分时电价水平和时段</title>
       <link>https://news.bjx.com.cn/html/20261228/1525740.shtml</link>
