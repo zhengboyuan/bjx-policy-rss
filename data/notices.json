@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://news.bjx.com.cn/html/20261231/1526458.shtml",
+    "title": "江苏独立储能容量电价：按2小时折算！82.5或165元/kW·年",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261231/1526456.shtml",
+    "title": "青海调频出清价格最高10元/MW，独立储能中标容量不超50%",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261231/1526454.shtml",
+    "title": "上海调频报价最高3元/MW，用户承担50%费用分摊",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
     "url": "https://news.bjx.com.cn/html/20261231/1526420.shtml",
     "title": "《上海市电力“安芯”工程实施方案》印发",
     "published_at": "2026-12-31T00:00:00+08:00",
