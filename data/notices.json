@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://news.bjx.com.cn/html/20261231/1526359.shtml",
+    "title": "深圳市生态环境局动态调整2025年度重点排放单位名单，移出2家单位",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261231/1526358.shtml",
+    "title": "《湖南省新型能源体系建设“十五五”规划》发布",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261231/1526356.shtml",
+    "title": "西北省间中长期市场：鼓励独立储能优先消纳新能源，可参照新能源属性交易",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261231/1526355.shtml",
+    "title": "美丽安徽建设十五五规划：落实碳排放双控，推进碳足迹碳普惠，探索CCER方法学研究",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
+    "url": "https://news.bjx.com.cn/html/20261231/1526353.shtml",
+    "title": "凉山州新型能源体系建设十五五规划印发",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "content_html": null,
+    "content_text": null,
+    "content_fetched_at": null,
+    "content_status": "pending",
+    "content_error": null
+  },
+  {
     "url": "https://news.bjx.com.cn/html/20261231/1526347.shtml",
     "title": "两部门印发《煤矿智能化建设指南（2026年）》",
     "published_at": "2026-12-31T00:00:00+08:00",
