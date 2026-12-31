@@ -6,8 +6,17 @@
     <description>非官方 RSS。保留已收录历史与正文，定时采集政策列表；版权归原作者。</description>
     <language>zh-cn</language>
     <ttl>30</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 16:26:56 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:57:07 +0800</lastBuildDate>
     <ns0:link href="https://zhengboyuan.github.io/bjx-policy-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>《上海市电力“安芯”工程实施方案》印发</title>
+      <link>https://news.bjx.com.cn/html/20261231/1526420.shtml</link>
+      <guid isPermaLink="true">https://news.bjx.com.cn/html/20261231/1526420.shtml</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>《上海市电力“安芯”工程实施方案》印发
+发布日期：
+来源：北极星电力网政策栏目。点击原文查看全文。</description>
+    </item>
     <item>
       <title>《内蒙古自治区“十五五”能源发展规划》全文发布</title>
       <link>https://news.bjx.com.cn/html/20261231/1526411.shtml</link>
